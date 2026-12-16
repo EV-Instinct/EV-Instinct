@@ -10,13 +10,19 @@
 
 | 项目 | 我解决的问题 | 直接查看 |
 |---|---|---|
-| **[01　RK3588 双系统移动机器人](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot)** <br> C++ · ROS 2 Foxy · micro-ROS | 建图节点在第一帧退出。修正搜索网格，再核对扫描时间与 TF，恢复静态地图输出。 | [排障过程](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot/blob/main/docs/slam.md) · [扫描处理](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot/blob/main/src/laser_scan_cleaner_cpp.cpp) |
-| **[02　Instinct Robotics 控制台](https://github.com/EV-Instinct/instinct-robotics-console)** <br> PySide6 · React · TypeScript | 12 秒内融合里程计有 360 帧，原始里程计却是 0 帧。通过独立订阅与台架观察，区分位姿估计和车轮反馈。 | [状态诊断](https://github.com/EV-Instinct/instinct-robotics-console/blob/main/src/studioLogic.ts) · [离线演示](https://github.com/EV-Instinct/instinct-robotics-console/blob/main/demo.mjs) |
-| **[03　RoadVision 道路视觉](https://github.com/EV-Instinct/roadvision-yolo-tracking)** <br> Python · YOLOv8 · ByteTrack | 用轨迹历史减少检测线附近的重复计数，并逐帧核对录像和导出结果。 | [九帧示例](https://github.com/EV-Instinct/roadvision-yolo-tracking/blob/main/demo_count.py) · [核心测试](https://github.com/EV-Instinct/roadvision-yolo-tracking/blob/main/tests/test_core_pipeline.py) |
+| **[01　RK3588 双系统移动机器人](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot)** <br> C++ · ROS 2 Foxy · micro-ROS | 建图节点在第一帧退出。修正搜索网格，再核对扫描时间与 TF，恢复静态地图输出。 | [排障过程](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot/blob/main/docs/slam.md) · [配对实验](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot/blob/main/docs/bench.md) |
+| **[02　Instinct Robotics 控制台](https://github.com/EV-Instinct/instinct-robotics-console)** <br> PySide6 · React · TypeScript | 12 秒内融合里程计有 360 帧，原始里程计却是 0 帧。通过独立订阅与台架观察，区分位姿估计和车轮反馈。 | [状态诊断](https://github.com/EV-Instinct/instinct-robotics-console/blob/main/src/studioLogic.ts) · [离线演示](https://github.com/EV-Instinct/instinct-robotics-console/releases/tag/v0.2.0) |
+| **[03　RoadVision 道路视觉](https://github.com/EV-Instinct/roadvision-yolo-tracking)** <br> Python · YOLOv8 · ByteTrack | 用轨迹历史减少检测线附近的重复计数，并逐帧核对录像和导出结果。 | [轨迹图](https://github.com/EV-Instinct/roadvision-yolo-tracking/blob/main/assets/trace.svg) · [核心测试](https://github.com/EV-Instinct/roadvision-yolo-tracking/blob/main/tests/test_core_pipeline.py) |
 
-[![Instinct Robotics 雷达工作台](assets/console.png)](https://github.com/EV-Instinct/instinct-robotics-console)
+[![RK3588 静态建图工作台](https://raw.githubusercontent.com/EV-Instinct/rk3588-ros2-mobile-robot/main/assets/mapping.png)](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot)
 
-*控制台实车界面记录 · 局部激光扫描与软件急停锁定状态。点击图片查看台架测试。*
+*实车静态建图 · 点击查看 C++ 节点、地图保存记录与 Foxy 容器测试。*
+
+## 离线复现
+
+- **ROS 2 Foxy**　[用容器编译并测试两个节点](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot#复现实验)。通过合成扫描与位姿测试消息时序、传感器配对和数据过期。
+- **Windows 控制台**　[下载诊断演示](https://github.com/EV-Instinct/instinct-robotics-console/releases/tag/v0.2.0)。离线查看五种设备状态，比较雷达中断与融合数据过期。
+- **计算机视觉**　[九帧越线实验](https://github.com/EV-Instinct/roadvision-yolo-tracking/blob/main/demo_count.py)。Python 标准库即可运行，无需模型或 GPU。
 
 ## 开发与实践
 
