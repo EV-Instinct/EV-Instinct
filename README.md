@@ -8,7 +8,7 @@
 
 我在厂商双系统底盘上接入 ROS 2，修复 SLAM 首帧退出和扫描时间错位，恢复 **288 × 248 格静态地图**。我也开发了 Windows 控制台，用两路指令和独立的里程计采样定位反馈缺口。
 
-[查看 56 条工程记录](https://ev-instinct.github.io/instinct-robotics-console/robot/#cases)　·　[拖动查看点动指令与雷达画面统计](https://ev-instinct.github.io/instinct-robotics-console/robot/#lab)　·　[比较四组文件快照](https://ev-instinct.github.io/instinct-robotics-console/robot/#diff)
+[查看 64 条工程记录](https://ev-instinct.github.io/instinct-robotics-console/robot/#cases)　·　[拖动查看点动指令与雷达画面统计](https://ev-instinct.github.io/instinct-robotics-console/robot/#lab)　·　[比较四组文件快照](https://ev-instinct.github.io/instinct-robotics-console/robot/#diff)
 
 [小车实测与复现](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot) · [打开交互诊断台](https://ev-instinct.github.io/instinct-robotics-console/) · [查看轨迹统计](https://github.com/EV-Instinct/roadvision-yolo-tracking)
 
