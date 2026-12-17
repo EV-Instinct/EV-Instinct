@@ -4,7 +4,11 @@
 
 北京科技大学天津学院 · 计算机科学与技术本科在读　｜　求职方向 **机器人系统集成 / 应用开发实习**
 
-我在一台 RK3588 移动机器人上做 ROS 2 与 RT-Thread 联调，也为它开发 Windows 控制台。调试时，我会把控制指令、传感器反馈和现场观察放在一起核对。下面是三个可以从源码和测试开始看的项目。
+### [主项目 · RK3588 移动机器人｜打开交互式工程记录 ↗](https://ev-instinct.github.io/instinct-robotics-console/robot/)
+
+我在厂商双系统底盘上接入 ROS 2，修复 SLAM 首帧退出和扫描时间错位，恢复 **288 × 248 格静态地图**。我也开发了 Windows 控制台，用两路指令和独立的里程计采样定位反馈缺口。
+
+[查看 56 条工程记录](https://ev-instinct.github.io/instinct-robotics-console/robot/#cases)　·　[拖动查看点动指令与雷达画面统计](https://ev-instinct.github.io/instinct-robotics-console/robot/#lab)　·　[比较四组文件快照](https://ev-instinct.github.io/instinct-robotics-console/robot/#diff)
 
 [小车实测与复现](https://github.com/EV-Instinct/rk3588-ros2-mobile-robot) · [打开交互诊断台](https://ev-instinct.github.io/instinct-robotics-console/) · [查看轨迹统计](https://github.com/EV-Instinct/roadvision-yolo-tracking)
 
